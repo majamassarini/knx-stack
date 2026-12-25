@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from enum import IntEnum
 
 DISCOVERY_MULTICAST_ADDR = "224.0.23.12"

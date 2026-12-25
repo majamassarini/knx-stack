@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 from knx_stack import Msg, Octect, Nibbles
 from knx_stack.definition.usb_hid import PacketType

@@ -17,3 +17,8 @@ repos:
       - id: mypy
         args: [--config-file=pyproject.toml]
         exclude: ^knx_stack/tests/
+
+  - repo: https://github.com/fsfe/reuse-tool
+    rev: v6.3.0
+    hooks:
+      - id: reuse-lint-file

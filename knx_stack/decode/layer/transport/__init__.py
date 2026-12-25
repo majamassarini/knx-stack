@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from knx_stack.decode.layer.transport import t_connect
 from knx_stack.decode.layer.transport import t_data_broadcast
 from knx_stack.decode.layer.transport import t_data_connected

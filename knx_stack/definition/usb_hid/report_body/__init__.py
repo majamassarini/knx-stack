@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from knx_stack.definition.usb_hid.report_body.usb_protocol_header import (
     FeatureId,
     ServiceId,

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2025 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 from collections.abc import Iterable
 from knx_stack.definition.knxnet_ip.core.disconnect.req import Msg

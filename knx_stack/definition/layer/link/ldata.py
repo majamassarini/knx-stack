@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from ctypes import c_uint8, LittleEndianStructure, c_uint16, Union
 from enum import IntEnum
 from knx_stack import Msg

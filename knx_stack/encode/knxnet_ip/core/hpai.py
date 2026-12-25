@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from knx_stack import Octect, Short
 from knx_stack.definition.knxnet_ip import Msg as NetMsg, IPV4_UDP
 

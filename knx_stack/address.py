@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from ctypes import c_uint8, c_uint16, LittleEndianStructure, Union
 
 

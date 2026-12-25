@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2025 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 from knx_stack import Octect, Short
 from knx_stack.definition.knxnet_ip import (
