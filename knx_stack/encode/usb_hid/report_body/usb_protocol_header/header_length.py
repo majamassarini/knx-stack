@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 from knx_stack.msg import Msg, Octect
 from knx_stack.definition.usb_hid import (

@@ -150,9 +150,10 @@ pip install knx-stack
 
 ## Contributing
 
-Pull requests are welcome.
+Pull requests are welcome! Read [CONTRIBUTING.md](CONTRIBUTING.md) first: contributors accept the [Contributor License Agreement](https://github.com/majamassarini/automate-home/blob/main/CLA.md) once, by ticking a box in their first pull request.
 
 ## License
 
-knx-stack is licensed under the MIT license.
+knx-stack is licensed under the MIT license (`MIT`, see [COPYING](COPYING)).
 
+The project follows the [REUSE](https://reuse.software) specification: every Python file starts with an SPDX header with the year it was created, and `REUSE.toml` covers the files that can't carry one.

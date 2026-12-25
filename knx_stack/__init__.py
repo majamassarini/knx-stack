@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from knx_stack.msg import Msg, Octect, Long, Short, Nibbles
 from knx_stack.address import (
     Address,

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 from knx_stack.encode.layer.transport.t_data_group import req
 from knx_stack.encode.layer.application.a_group_value_write.encode import (

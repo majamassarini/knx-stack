@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2025 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 import unittest
 import knx_stack
 

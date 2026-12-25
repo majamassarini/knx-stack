@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 from knx_stack.definition.knxnet_ip import HEADER_SIZE_10, KNXNETIP_VERSION_10
 from knx_stack.msg import Msg, Octect

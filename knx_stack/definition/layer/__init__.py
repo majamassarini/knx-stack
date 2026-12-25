@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2020 Maja Massarini
+# SPDX-License-Identifier: MIT
+
 from knx_stack.definition.layer.link import (
     AddressType,
     ConfirmFlag,
