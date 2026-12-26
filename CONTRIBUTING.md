@@ -22,6 +22,6 @@ Every contributor accepts the [Contributor License Agreement](https://github.com
 
 ## Changes to CI and tool configuration
 
-They need the maintainer's review; changes to `.claude/` and `.vscode/`
-aren't accepted. See [Reviewing pull
-requests](https://github.com/majamassarini/automate-home/blob/main/CONTRIBUTING.md#reviewing-pull-requests).
+Changes to `.github/`, `.fullsend/`, `.devcontainer/` or
+`.pre-commit-config.yaml` need the maintainer's review. Changes to
+`.claude/` and `.vscode/` aren't accepted.
