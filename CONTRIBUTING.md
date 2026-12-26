@@ -22,9 +22,6 @@ Every contributor accepts the [Contributor License Agreement](https://github.com
 
 ## Changes to CI and tool configuration
 
-A pull request that changes `.github/`, `.fullsend/`,
-`.pre-commit-config.yaml`, `.devcontainer/`, `.claude/` or `.vscode/`
-needs an extra review: its `sensitive-paths` check stays red until the
-maintainer has reviewed it. Changes to `.claude/` and `.vscode/` aren't
-accepted. See [how pull requests are
-reviewed](https://github.com/majamassarini/automate-home/blob/main/CONTRIBUTING.md#reviewing-pull-requests).
+They need the maintainer's review; changes to `.claude/` and `.vscode/`
+aren't accepted. See [Reviewing pull
+requests](https://github.com/majamassarini/automate-home/blob/main/CONTRIBUTING.md#reviewing-pull-requests).
