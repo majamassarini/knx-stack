@@ -19,3 +19,12 @@ Every contributor accepts the [Contributor License Agreement](https://github.com
 - Every Python file starts with an SPDX header (see the README's License section); a new file carries the year it was created.
 - Run `pre-commit run --all-files` before you push: it also checks the licence headers (`reuse lint`).
 - Add tests for what you change.
+
+## Changes to CI and tool configuration
+
+A pull request that changes `.github/`, `.fullsend/`,
+`.pre-commit-config.yaml`, `.devcontainer/`, `.claude/` or `.vscode/`
+needs an extra review: its `sensitive-paths` check stays red until the
+maintainer has reviewed it. Changes to `.claude/` and `.vscode/` aren't
+accepted. See [how pull requests are
+reviewed](https://github.com/majamassarini/automate-home/blob/main/CONTRIBUTING.md#reviewing-pull-requests).
