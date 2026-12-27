@@ -4,11 +4,19 @@
 [![codecov](https://codecov.io/gh/majamassarini/knx-stack/branch/main/graph/badge.svg)](https://codecov.io/gh/majamassarini/knx-stack)
 [![Documentation Status](https://readthedocs.org/projects/knx-stack/badge/?version=latest)](https://knx-stack.readthedocs.io/en/latest/?badge=latest)
 
-A Python 3 KNX stack, not complete but easily extensible.
+A Python 3 KNX stack, not complete but easily extensible. It is what
+[automate-knx-plugin](https://github.com/majamassarini/automate-knx-plugin)
+uses to talk to the KNX bus for [automate-home](https://github.com/majamassarini/automate-home).
 
 It is able to *encode/decode* knx messages for both **USB HID** and **KNXnet IP**.
 
 It can be used with an **asynchronous** or **synchronous** client.
+
+## Installation
+
+```shell
+pip install knx-stack
+```
 
 ## Examples
 
@@ -138,13 +146,7 @@ It can be used with an **asynchronous** or **synchronous** client.
 ```
 
 
-## Installation
-
-```
-pip install knx-stack
-```
-
-## Diving In
+## Documentation
 
 [Documentation](https://knx-stack.readthedocs.io/en/latest/?badge=latest)
 
